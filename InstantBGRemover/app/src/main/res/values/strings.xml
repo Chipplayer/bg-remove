@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Instant BG Remover</string>
+    <string name="title_instant_bg">Instant BG</string>
+    <string name="title_remover">Remover</string>
+    <string name="prompt_choose_files">Choose the files to remove\nbackground.</string>
+    <string name="btn_choose_files">Choose Files</string>
+    <string name="privacy_caption">Free Forever, Safe and your\nFiles never leave your device.</string>
+    <string name="status_removing">Removing…</string>
+    <string name="btn_download">Download</string>
+    <string name="btn_share">Share</string>
+    <string name="label_cutout">Cutout</string>
+    <string name="label_original">Original</string>
+    <string name="cd_app_logo">Instant BG Remover official logo</string>
+    <string name="cd_processed_preview">Processed image preview</string>
+    <string name="cd_original_preview">Original image preview</string>
+    <string name="cd_share_image">Share transparent PNG</string>
+</resources>

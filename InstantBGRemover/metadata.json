@@ -1,0 +1,6 @@
+{
+  "name": "Instant BG Remover",
+  "description": "Local, privacy-first AI background remover producing transparent PNG images on Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
